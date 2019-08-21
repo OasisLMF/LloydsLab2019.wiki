@@ -13,12 +13,12 @@ An important part of the initial work is to define the main technical requiremen
 
 # Technology options (not exhaustive)
 * RDBMS
-** SQL Server
-** Postgres
+    * SQL Server
+    * Postgres
 * HDF
 * Files + Querytools
-** CSV + Presto
-** Parquet + Presto
+    * CSV + Presto
+    * Parquet + Presto
 
 # PoC definition
 
