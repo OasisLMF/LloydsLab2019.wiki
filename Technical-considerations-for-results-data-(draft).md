@@ -1,40 +1,43 @@
 # Technical considerations for results data
 
-Initial work on technical considerations for results data: 
-* Define the main technical requirements for a results data format
+The kickoff work on technical considerations for results data will focus on: 
+* List main technical requirements for a results data format
 * Identify some data technologies that could be used
-* Perform some initial POC work using these technologies. 
+* Perform some initial POC work using these technologies
 
-This work will then be combined with the more complete data specification work to produce some real example results packets. Ultimately this will be incorporated into the Oasis platform, though this will scheduled after the Lab timeline.
+This will then be aligned with the more data specification work, probably at the Lab mid-point, to the concentrate on producing some complete, real example results packets. Ultimately this format will be incorporated into the Oasis platform, though this will beyond the Lab timeline.
 
 # Requirements
 * Data modelling
-    Can the technology support appropriate data schemas for results (ELTs, PLTs etc) and analysis meta-data?
+    Can the technology support appropriate data schemas for results (ELTs, PLTs etc) as well as analysis meta-data?
     Can the results be combined with exposure data in a results package?
-* Portability
+* Interoperability 
     Can the technology be used for sharing results between organizations? 
     Is it compatible with different operating systems and architectures? 
     Does it support compression for making larger data-sets easy to store and share?
+    Is it tightly coupled to a particular vendor and/or architecture.
+    Does the technology work well with APIs?
 * Appropriateness for market IT
     Is the technology suitable for adoption and support by typical market IT teams? 
-    What support is available?
+    What level of support is available?
 * Future proof
     Is the technology a good long term solution? 
-    Will it allow the market to take advantage of new data management capabilities?
+    Will it allow the market to take advantage of modern data management capabilities?
     Is it compatible with cloud architectures?
 * Queryability
     How easy is it to query the data using SQL and/or programmatic tools such as Python?
-    Does the querying perform will for larger analyses? 
-    Can querying be performed across results to support grouping, both at the small scale (single cedant  < 10 analyses) and larger scale (portfolio roll up  > 100 analyses)
+    Does the querying perform well, especially for larger analyses? 
+    Can querying be performed across results to support grouping?
 * Auditability
-    Can the results be verified?
-    Can an audit trail if any edits be preserved?
+    Can the data provenance be verified?
+    Can an audit trail of any edits be preserved?
 
 # Technology options (not exhaustive!)
 * RDBMS
     * SQL Server    
     * Postgres
-Incumbent technology, so well supported and understood, even though directly sharing database files is unusual approach.
+Incumbent technology, so well supported and understood
+Directly sharing database files is unusual approach.
 Widespread knowledge of SQL.
 Row-wise relational model not well suited to large data-sets - recent columnar extensions could be explored.
 * HDF
