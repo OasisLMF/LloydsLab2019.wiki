@@ -11,6 +11,10 @@ This will then be aligned with the results format specification work, around the
 * Data modelling
     * Can the technology support appropriate data schemas for results (ELTs, PLTs etc) as well as analysis meta-data?
     * Can the results be combined with exposure data in a results package?
+* Performance
+   * Is the format efficient for capturing results from an analysis? Does it support parallel writes?
+   * Does the format support data compression? How does this impact performance?
+   * What read operations does the format support?
 * Interoperability 
     * Can the technology be used for sharing results between organizations? 
     * Is it compatible with different operating systems and architectures? 
