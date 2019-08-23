@@ -1,11 +1,11 @@
 # Technical considerations for results data
 
 The kickoff work on technical considerations for results data will focus on: 
-* List main technical requirements for a results data format
-* Identify some data formats and technologies that could be used (there are many!)
-* Pick some good technology candidates and perform an initial POCs for assess suitability
+* Listing main technical requirements for a results data format
+* Identifying some data formats and technologies that could be used (there are many!)
+* Picking some good technology candidates and perform an initial POCs for assess suitability
 
-This work will then be aligned with the results format specification work, around the Lab mid-point, to concentrate on producing concrete and complete example results packets. Ultimately this format will be incorporated into the Oasis platform but this will beyond the Lab timeline.
+This work will then be aligned with the results format specification work, around the Lab mid-point (2nd Oct.), to concentrate on producing concrete and complete example results packets. Ultimately this format will be incorporated into the Oasis platform but this will be beyond the Lab timeline.
 
 # Requirements
 * Data modelling
