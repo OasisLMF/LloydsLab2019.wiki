@@ -32,11 +32,14 @@ This work will then be aligned with the results format specification work, aroun
     * Is it compatible with cloud architectures and highly parallel systems?
 * Queryability
     * How easy is it to query the data using SQL and/or programmatic tools such as Python?
+    * Interoperability with modern analytics/big data tools such as spark and presto.
     * Does the querying perform well, especially for larger analyses? 
     * Can querying be performed across results to support grouping?
 * Auditability
     * Can the data provenance be verified?
     * Can an audit trail of any edits be preserved?
+* Data migration
+    * As data models evolve over time, result sets must be interoperable.
 
 # Technology options (not exhaustive!)
 * RDBMS (SQL Server, Postgres, MySQL)
@@ -52,7 +55,8 @@ This work will then be aligned with the results format specification work, aroun
     * HDF organization that could help with support and customization for market use - has performed a similar function in other sectors e.g. pharma. 
 * Files + Query engine (e.g Parquet + Presto, but many other options)
     * Highly scalable.
-    * Works well with cloud architectures.
+    * De facto standard with cloud deployments.
+    * Has SQL interface.
     * Columnar format seems well suited to simulation output.
 
 # PoC definition
