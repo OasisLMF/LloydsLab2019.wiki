@@ -62,12 +62,13 @@ This work will then be aligned with the results format specification work, aroun
 # PoC definition
 Simple results dataset: Analysis settings + group attributes + simulation data (use PLTs not ELTs for test examples)
 Example PLT data ranges: 
-* Num periods: 10k - 100k
-* Num risks: 100k - 5M
+* Num periods: 10k - 500k
+* Num locations: 100k - 5M
 * Num of output groupings: 1-10
 * Num of fields in output groupings: 1-10
-* Num samples: 10-100
-* Num events per period: 5-30
+* Num of groups per output grouping: 10-100k
+* Num samples: 10-1000
+* Num events per period: 5-100
 
 Example queries:
 * AAL
@@ -76,5 +77,5 @@ Example queries:
 * Top 10 risks
 
 Grouping:
-* Single cedant: 5 analyses
+* Single cedant: 1-5 analyses
 * Rollup: 100-1500 analyses
