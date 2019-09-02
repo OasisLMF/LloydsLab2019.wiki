@@ -1,4 +1,4 @@
-# Project Charter: “Driving efficiency, enabling choice in exposure management tools” 
+# Project Charter: “Driving efficiency, enabling choice in exposure management” 
 
 Oasis Loss Modelling Framework’s Lloyd’s Lab Cohort 3 goal: Creating an Open Standard for Catastrophe Models Results Output; empowering choice in models and analytical tools
 
@@ -10,10 +10,10 @@ To improve efficiency, increase choice, lower costs and improve the speed of ana
 
 To create a more standardised, packaged and documented open-source format for catastrophe model results output that will create more choice for industry participants. Specifically, participation in the Lloyd’s Lab Cohort 3 innovation lab will enable the framework for the following:
 
-1.	Creation of a new “open standard” for catastrophe model results data, which in turn will: 
-a.	Enable the design of a seamless Market Share analytics integration through PERILS AG data
-2.	Design a process to allow for catastrophe models to be run once and the results to be shared with an audit trail.
-3.	Creation and testing of a process for the use of alternative catastrophe models
+1. Creation of a new “open standard” for catastrophe model results data, which in turn will: 
+* . Enable the design of a seamless Market Share analytics integration through PERILS AG data
+2. Design a process to allow for catastrophe models to be run once and the results to be shared with an audit trail.
+2. Creation and testing of a process for the use of alternative catastrophe models
 
 ## Scope
 
@@ -38,21 +38,18 @@ Some new ideas may evolve during the course of the Lloyd’s Lab that could expa
 ## Organisation (to be completed)
 **Project Sponsor:** Lloyds’s Market and brokers.
 **Working Groups:**
-Working Groups (WGs) will be established to leverage specific skill sets around user needs for results outputs and the technology required to support these needs. These WGs will operate concurrently, overseen by a Steering Group (SG) to ensure consistency of approach. The WGs may empower various workstreams to investigate:
-
-* Results standards
-* Use cases
-* Output formats
-* Multi-model use
-* Licensing
-* Adoption of the new Open Standard
-* Governance
-* Legal / Regulatory challenges
-* Etc.
+Working Groups (WGs) will be established to leverage specific skill sets around user needs for results outputs and the technology required to support these needs. These WGs will operate concurrently, overseen by a Steering Group (SG) to ensure consistency of approach. 
 
 Two initial WGs will be established:
-* Results Output WG: 
-* Technology WG:
+* **Results Output WG**: to focus on Open Standard for catastrophe model results
+* **Technology WG**: to focus on enabling the process for efficient use of alternative models
+The WGs may empower various workstreams to investigate:
+* Results standards / Output formats
+* Use cases / Multi-model use
+* Adoption of the new Open Standard
+* Governance
+* Licensing / Legal / Regulatory challenges
+* Etc.
 Each WG may have to cover common ground from the investigations of the workstreams.
 
 **### Working Groups - Initial Members:**
