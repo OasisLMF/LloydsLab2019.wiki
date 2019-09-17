@@ -1,12 +1,5 @@
 # Technical considerations for results data
 
-The technology work group will focus on enabling the process for efficient use of alternative models. One of ultimate goal of the Lloyd's lab work is to deliver a sample results output package. The proposed kickoff work is: 
-1. Listing main technical requirements for a results data format
-1. Identifying some data formats and technologies that could be used (there are many!)
-1. Picking a small number good technology candidates and perform an initial POCs for assess suitability
-
-This work will then be aligned with the results format specification work, around the Lab mid-point (2nd Oct.), to concentrate on producing concrete and complete example results packets. Ultimately this format will be incorporated into the Oasis platform but this will be beyond the Lab timeline.
-
 # Requirements
 * Data modelling
     * Can the technology support appropriate data schemas for results (ELTs, PLTs etc) as well as analysis meta-data?
