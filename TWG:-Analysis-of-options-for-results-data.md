@@ -1,5 +1,4 @@
-To investigate the options for storing the results data, example data packages were created using output from the GEM Dominican Republic example model ran in Oasis. The proposed results package had the following structure with ground up and insured losses, overall and by geography. The structure below is for the particular case of CSV data files - other options are considered below.
-
+To investigate the options for storing the results data we created example data packages using real output from the GEM Dominican Republic example model ran in Oasis. a proposed results package had the following structure with both ground up and insured losses, and gloss groupings by portfolios (all) and by geography. The structure shown below is for the particular case of CSV data files - other options are considered below. Note that this is a first pass at the possible structure, and will be subject to review and refinement.
 ```
 .
 ├── analysis_settings.json
@@ -41,26 +40,34 @@ To investigate the options for storing the results data, example data packages w
 
 ```
 # HDF5
-- Script to create example package here: https://github.com/OasisLMF/LloydsLab2019/blob/master/TWG/option1_hdf/example/create_example.sh
-- Size of example data package: 118MB.
-- Low level libraries for working with the data files, higher level libraries for working with data-tables etc
+- Script to create example package in HDF5 format here: https://github.com/OasisLMF/LloydsLab2019/blob/master/TWG/option1_hdf/example/create_example.sh
+- Size of example package: 118MB.
+- Low level libraries for working with the data files (C++), higher level libraries for working with data-tables etc (Python and other languages).
 - Not clear how to save structured meta-data or other file types.
-- Complex APIs and documentation.
+- APIs, data structures and documentation are all quite complex.
 - Some, but not widespread, use in the market especially for large simulation output.
-- Does not work well with cloud architectures. There is an HDF specific cloud server, but this hasn't been evaluated and is not widely used.
+- Does not work well with cloud architectures. There is an HDF specific cloud server, but this hasn't been evaluated and is not widely used. Does not integrate with modern data platforms.  
+- Integrating with SQL server would require bespoke development work. No existing tooling for database interoperability. 
+- HDF specific query tool and language called HFql. Seemed a bit cumbersome to install and use.
 
 # Files
 - Script to create example packages here: https://github.com/OasisLMF/LloydsLab2019/blob/master/TWG/option2_files/example/create_example.sh
 - Size of example data packages: 140 MB (CSV), 43 MB (gzipped CSV), 48 MB (Parquet)
+- Good language and tool support for all of these formats.
+- Files will obviously work well with cloud architectures - can be put directly into object stores like S3. All the formats investigated for results will work well with modern data platforms.
 - Json is the obvious format for meta-data
-- 
+- Smaller results files could be CSV or Json
+- We investigated a range of formats for larger results files (ELTs and PLTs), specifically CSV, gzipped CSV and Parquet.
 
 | Num periods | Event rate | Num samples | CSV size | gzipped CSV | Parquet | CSV write (secs) | CSV load (secs) | Gzipped CSV write (secs) | Gzipped CSV read (secs) | Parquet write (secs) | Parquet read (secs) |
 |-------------|------------|-------------|----------|-------------|---------|------------------|-----------------|--------------------------|-------------------------|----------------------|---------------------|
 | 1,000       | 10         | 10          | 30MB     | 12MB        | 8MB     | 6.7              | 0.3             | 12.8                     | 0.6                     | 0.1                  | 0.0                 |
 | 10,000      | 10         | 10          | 313MB    | 123MB       | 82MB    | 61.7             | 3.2             | 132.7                    | 5.4                     | 0.8                  | 0.3                 |
 | 100,000     | 10         | 10          | 3.3GB    | 1.24GB      | 0.8GB   | 624.9            | 33.3            | 1350.0                   | 57.3                    | 7.3                  | 9.2                 |
- 
-- Integrates very easily with Pandas etc
-- Range of files - select appropriate format for different use cases.
-- Use of table schema: https://github.com/frictionlessdata/tableschema-py
+
+- Parquet is generally recommended for Dask, Presto etc, and supports efficient push-down queries. 
+- Use of table schema: https://github.com/frictionlessdata/tableschema-py could be useful for working with packages.
+- Lots of tools for integration with SQL databases. Bespoke work may be required for loading large results sets efficiently.
+
+
+
