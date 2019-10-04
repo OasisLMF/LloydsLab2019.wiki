@@ -39,7 +39,7 @@ To investigate the options for storing the results data we created example data 
 └── results_package.json
 
 ```
-# HDF5
+# Option 1- HDF5
 - Script to create example package in HDF5 format here: https://github.com/OasisLMF/LloydsLab2019/blob/master/TWG/option1_hdf/example/create_example.sh
 - Size of example package: 118MB.
 - Low level libraries for working with the data files (C++), higher level libraries for working with data-tables etc (Python and other languages).
@@ -50,7 +50,7 @@ To investigate the options for storing the results data we created example data 
 - Integrating with SQL server would require bespoke development work. No existing tooling for database interoperability. 
 - HDF specific query tool and language called HFql. Seemed a bit cumbersome to install and use.
 
-# Files
+# Option 2 - Files
 - Script to create example packages here: https://github.com/OasisLMF/LloydsLab2019/blob/master/TWG/option2_files/example/create_example.sh
 - Size of example data packages: 140 MB (CSV), 43 MB (gzipped CSV), 48 MB (Parquet)
 - Good language and tool support for all of these formats.
