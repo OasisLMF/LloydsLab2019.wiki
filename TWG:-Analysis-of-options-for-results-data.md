@@ -1,4 +1,4 @@
-To investigate the options for storing the results data we created example data packages using real output from the GEM Dominican Republic example model ran in Oasis. a proposed results package had the following structure with both ground up and insured losses, and gloss groupings by portfolios (all) and by geography. The structure shown below is for the particular case of CSV data files - other options are considered below. Note that this is a first pass at the possible structure, and will be subject to review and refinement.
+To investigate the options for storing the results data we created example data packages using real output from the GEM Dominican Republic example model ran in Oasis. A proposed example results package had the following structure in this specific case containing both ground up and insured losses, and loss groupings by portfolios (all) and by geography. The structure shown below is for the particular case of CSV data files - other options are considered below. Note that this is a first pass at the possible structure, and will be subject to review and refinement. It is also a subset of the file types, financial perspectives and groupings that will ultimately be supported. 
 ```
 .
 ├── analysis_settings.json
@@ -66,8 +66,8 @@ To investigate the options for storing the results data we created example data 
 | 100,000     | 10         | 10          | 3.3GB    | 1.24GB      | 0.8GB   | 624.9            | 33.3            | 1350.0                   | 57.3                    | 7.3                  | 9.2                 |
 
 - Parquet is generally recommended for Dask, Presto etc, and supports efficient push-down queries. 
-- Use of table schema: https://github.com/frictionlessdata/tableschema-py could be useful for working with packages.
-- Lots of tools for integration with SQL databases. Bespoke work may be required for loading large results sets efficiently.
+- Python table schema could be useful for working with data packages: : https://github.com/frictionlessdata/tableschema-py See also the Frictionless Data initiative and tooling: https://frictionlessdata.io/
+- Lots of tools for integration with SQL databases. Bespoke work may be required for loading large results sets efficiently. Also options to mount Parquet files into SQL tables for querying, though we haven't tried this.
 
 
 
