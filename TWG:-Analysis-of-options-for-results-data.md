@@ -57,7 +57,7 @@ To investigate the options for storing the results data we created example data 
 - Files will obviously work well with cloud architectures - can be put directly into object stores like S3. All the formats investigated for results will work well with modern data platforms.
 - Json is the obvious format for meta-data
 - Smaller results files could be CSV or Json
-- We investigated a range of formats for larger results files (ELTs and PLTs), specifically CSV, gzipped CSV and Parquet. As you would expect, Parquet and Gzipped CSV give much smaller and roughly comparable file sizes. Parquet read/writes seem to perform much better - this was using the Pandas dataframe read/write utilities.
+- We benchmarked three formats for larger results files (ELTs and PLTs), specifically CSV, gzipped CSV and Parquet. As you would expect, Parquet and Gzipped CSV give much smaller and roughly comparable file sizes. Parquet read/writes seem to perform much better - this was using the Pandas dataframe read/write utilities.
 
 | Num periods | Event rate | Num samples | CSV size | gzipped CSV | Parquet | CSV write (secs) | CSV load (secs) | Gzipped CSV write (secs) | Gzipped CSV read (secs) | Parquet write (secs) | Parquet read (secs) |
 |-------------|------------|-------------|----------|-------------|---------|------------------|-----------------|--------------------------|-------------------------|----------------------|---------------------|
