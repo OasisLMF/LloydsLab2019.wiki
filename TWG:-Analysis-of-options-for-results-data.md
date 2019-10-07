@@ -3,7 +3,8 @@ A proposed example results package has the following structure.
 In this specific case the package contains ground up and insured losses, and loss groupings by portfolios (all) and by geography. 
 The package shown below is for the particular case of CSV data files - other options are considered below. 
 Note that this is a first pass at the possible structure, and will be subject to review and refinement. 
-### It is also a subset of the file types, financial perspectives and groupings that will ultimately be supported. 
+It contains a subset of the file types, financial perspectives and groupings that will ultimately be supported. 
+
 ```
 .
 ├── analysis_settings.json
