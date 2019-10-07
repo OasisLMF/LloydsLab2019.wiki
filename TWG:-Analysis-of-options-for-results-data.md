@@ -46,6 +46,7 @@ Note that this is a first pass at the possible structure, and will be subject to
 ```
 # Option 1- HDF5
 - Script to create example package in HDF5 format here: https://github.com/OasisLMF/LloydsLab2019/blob/master/TWG/option1_hdf/example/create_example.sh
+- Example HDF5 file can be found here: https://www.dropbox.com/sh/1e7a7flialqdwkq/AAApgIpqDAoY1EjZK0DA-fHya?dl=0
 - Size of example package: 118MB.
 - Low level libraries for working with the data files (C++), higher level libraries for working with data-tables etc (Python and other languages).
 - Not clear how to save structured meta-data or other file types.
@@ -57,6 +58,7 @@ Note that this is a first pass at the possible structure, and will be subject to
 
 # Option 2 - Files
 - Script to create example packages here: https://github.com/OasisLMF/LloydsLab2019/blob/master/TWG/option2_files/example/create_example.sh
+- Example packages can be found here: https://www.dropbox.com/sh/pappjopoy0fekmp/AABBRyA5jZvRH2p3H7fd7dh5a?dl=0
 - Size of example data packages: 140 MB (CSV), 43 MB (gzipped CSV), 48 MB (Parquet)
 - Good language and tool support for all of these formats.
 - Files will obviously work well with cloud architectures - can be put directly into object stores like S3. All the formats investigated for results will work well with modern data platforms.
