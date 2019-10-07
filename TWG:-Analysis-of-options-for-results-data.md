@@ -1,4 +1,9 @@
-To investigate the options for storing the results data we created example data packages using real output from the GEM Dominican Republic example model ran in Oasis. A proposed example results package had the following structure in this specific case containing both ground up and insured losses, and loss groupings by portfolios (all) and by geography. The structure shown below is for the particular case of CSV data files - other options are considered below. Note that this is a first pass at the possible structure, and will be subject to review and refinement. It is also a subset of the file types, financial perspectives and groupings that will ultimately be supported. 
+To investigate the options for storing the results data we created example data packages using real output from the GEM Dominican Republic example model ran in Oasis. 
+A proposed example results package has the following structure. 
+In this specific case the package contains ground up and insured losses, and loss groupings by portfolios (all) and by geography. 
+The package shown below is for the particular case of CSV data files - other options are considered below. 
+Note that this is a first pass at the possible structure, and will be subject to review and refinement. 
+### It is also a subset of the file types, financial perspectives and groupings that will ultimately be supported. 
 ```
 .
 ├── analysis_settings.json
@@ -46,7 +51,7 @@ To investigate the options for storing the results data we created example data 
 - Not clear how to save structured meta-data or other file types.
 - APIs, data structures and documentation are all quite complex.
 - Some, but not widespread, use in the market especially for large simulation output.
-- Does not work well with cloud architectures. There is an HDF specific cloud server, but this hasn't been evaluated and is not widely used. Does not integrate with modern data platforms.  
+- Does not work well with cloud architectures. There is an HDF specific cloud server, but this hasn't been directly evaluated and is not widely used. HDF does not integrate with modern data platforms.  
 - Integrating with SQL server would require bespoke development work. No existing tooling for database interoperability. 
 - HDF specific query tool and language called HFql. Seemed a bit cumbersome to install and use.
 
@@ -57,7 +62,7 @@ To investigate the options for storing the results data we created example data 
 - Files will obviously work well with cloud architectures - can be put directly into object stores like S3. All the formats investigated for results will work well with modern data platforms.
 - Json is the obvious format for meta-data
 - Smaller results files could be CSV or Json
-- We benchmarked three formats for larger results files (ELTs and PLTs), specifically CSV, gzipped CSV and Parquet. As you would expect, Parquet and Gzipped CSV give much smaller and roughly comparable file sizes. Parquet read/writes seem to perform much better - this was using the Pandas dataframe read/write utilities.
+- We benchmarked three formats for larger results files (ELTs and PLTs), specifically CSV, gzipped CSV and Parquet. As you would expect, Parquet and Gzipped CSV give much smaller file sizes that CSV and are roughly comparable. Parquet read/writes seem to perform much better, at least using the Pandas dataframe read/write utilities.
 
 | Num periods | Event rate | Num samples | CSV size | gzipped CSV | Parquet | CSV write (secs) | CSV load (secs) | Gzipped CSV write (secs) | Gzipped CSV read (secs) | Parquet write (secs) | Parquet read (secs) |
 |-------------|------------|-------------|----------|-------------|---------|------------------|-----------------|--------------------------|-------------------------|----------------------|---------------------|
@@ -67,7 +72,7 @@ To investigate the options for storing the results data we created example data 
 
 - Parquet is generally recommended for Dask, Presto etc, and supports efficient push-down queries. 
 - Python table schema could be useful for working with data packages: : https://github.com/frictionlessdata/tableschema-py See also the Frictionless Data initiative and tooling: https://frictionlessdata.io/
-- Lots of tools for integration with SQL databases. Bespoke work may be required for loading large results sets efficiently. Also options to mount Parquet files into SQL tables for querying, though we haven't tried this.
+- Lots of tools for integration with SQL databases. Bespoke work may be required for loading large results sets efficiently. Also options to mount Parquet files into SQL tables for querying, though this hasn't been evaluated.
 
 
 
