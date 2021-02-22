@@ -3,7 +3,7 @@
 
 If you missed the actual presentation, please take a look at this link:
 
-[Lloyd'sLab Presentation](https://www.dropbox.com/sh/7zsbwb1brxj5jnu/AACly3eHHxRskpYM9ArDs1ZIa?dl=0)
+[Lloyd'sLab Presentation](https://github.com/OasisLMF/LloydsLab2019/blob/master/LloydsLabDemoDay_13112019.pdf)
 
 Do please write to us at Oasis LMF (info@oasislmf.org) if you would like further details or wish to be involved in the Steering Group.
 
